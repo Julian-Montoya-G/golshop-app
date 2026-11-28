@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GolShop</string>
+    <string name="title_activity_main">GolShop</string>
+    <string name="package_name">com.julian.golshop</string>
+    <string name="custom_url_scheme">com.julian.golshop</string>
+</resources>
