@@ -15,7 +15,6 @@ Los clientes exploran el catálogo, compran y hablan en vivo con el vendedor. El
 - **Repositorio de la app:** https://github.com/Julian-Montoya-G/golshop-app
 - **Prototipo (Lovable):** https://lovable.dev/preview/1t9OjbY2Db3mKTrC9vlRN97jaYhaFpJv
 - **Repositorio del prototipo:** https://github.com/Julian-Montoya-G/golshop-f-tbol-store
-- **Documento final (alcance y tecnologías):** [docs/Documento_Final.md](docs/Documento_Final.md)
 
 ## Tecnologías
 
